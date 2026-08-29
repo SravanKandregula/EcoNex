@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+/* Custom Indian Flag Colors & Clean Accents */
+:root {
+  --saffron-primary: #FF7722;
+  --saffron-dark: #E65100;
+  --green-primary: #0E7A0D;
+  --green-dark: #0A5A09;
+  --navy-chakra: #000080;
+}
+
+.bg-tiranga-saffron {
+  background-color: #FF7722;
+}
+.text-tiranga-saffron {
+  color: #E65100;
+}
+.border-tiranga-saffron {
+  border-color: #FF7722;
+}
+
+.bg-tiranga-green {
+  background-color: #0E7A0D;
+}
+.text-tiranga-green {
+  color: #0E7A0D;
+}
+.border-tiranga-green {
+  border-color: #0E7A0D;
+}
+
+.bg-tiranga-navy {
+  background-color: #000080;
+}
+.text-tiranga-navy {
+  color: #000080;
+}
+.border-tiranga-navy {
+  border-color: #000080;
+}
+
+/* Clean Micro-stripe */
+.tiranga-micro-stripe {
+  height: 2px;
+  background: linear-gradient(90deg, #FF7722 0%, #FF7722 33.33%, #FFFFFF 33.33%, #FFFFFF 66.66%, #0E7A0D 66.66%, #0E7A0D 100%);
+}
+
+.tiranga-badge {
+  background: linear-gradient(135deg, rgba(255, 119, 34, 0.08) 0%, rgba(255, 255, 255, 0.95) 50%, rgba(14, 122, 13, 0.08) 100%);
+}
+
+/* Heat signature animation */
+@keyframes heatPulse {
+  0%, 100% {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+.animate-heat-pulse {
+  animation: heatPulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Minimalist scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom Leaflet Map Dark Theme Styling */
+.leaflet-container {
+  background-color: #020617 !important;
+  font-family: inherit;
+}
+
+.leaflet-tooltip-custom {
+  background: rgba(15, 23, 42, 0.95) !important;
+  border: 1px solid #334155 !important;
+  color: #ffffff !important;
+  border-radius: 12px !important;
+  padding: 10px 14px !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5) !important;
+}
+.leaflet-tooltip-custom::before {
+  border-top-color: rgba(15, 23, 42, 0.95) !important;
+}
+
+.custom-leaflet-marker {
+  background: transparent;
+  border: none;
+}
+
+/* Invert OpenStreetMap tiles into high-contrast dark GIS theme without watermarks */
+.dark-tile-layer {
+  filter: invert(100%) hue-rotate(180deg) brightness(90%) contrast(95%);
+}
+

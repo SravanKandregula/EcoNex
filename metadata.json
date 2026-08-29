@@ -1,0 +1,6 @@
+{
+  "name": "Delhi-NCR CleanAir AI - Pollution Forecasting & Policy Dashboard",
+  "description": "AI-driven pollution source identification, 48-hour forecasting, historical satellite imagery trend analysis, interactive hotspot heatmaps, and GRAP policy action dashboard for Delhi-NCR with Tiranga patriotic styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
